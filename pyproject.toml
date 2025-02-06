@@ -5,6 +5,7 @@ version     = '0.0.1'
 readme      = 'README.md'
 dependencies= [
 'data_manipulation_utilities',
+'rx_fitter',
 'pandas',
 ]
 
@@ -15,6 +16,7 @@ dev  = ['pytest']
 where= ['src']
 
 [project.scripts]
+compare_yields='rx_tables_scripts.compare_yields:main'
 
 [tool.setuptools.package-data]
 'rx_tables_data' = ['*/*.csv']
